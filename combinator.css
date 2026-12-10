@@ -1,0 +1,33 @@
+p{
+    background-color: yellow;
+}
+/* amily: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}.container{
+    font-f */
+/* CSS COMBINATOR */
+.container{
+    font-family:"Noto Sans Cuneiform", sans-serif;
+}
+/* 1. Descendenet paragraph */
+/* only target the  */
+.container p{
+    background-color:  red;   
+}
+/*2- CHILD COMBINATOR */
+/* TARGET OF THE DIRECT CHILD */
+.container >p {
+     background-color: blue; 
+}
+/*3-NEXT SIBLING COMBINATOR */
+ .container h1 + p {
+
+    background-color: aqua;
+}
+/* 4 SUBSEQUENT COMBINATOR */
+.container h1~ p{
+    background-color: chartreuse;
+                                                                                               
+}
+/* .container p+p{
+    background-color: black;
+} */

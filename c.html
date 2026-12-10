@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: aqua;
+        }
+        .my-class{
+            display:grid;
+            grid-template-areas:
+            "header header header"
+            "aside main hi"
+            "footer footer footer ";
+            grid-template-columns:1fr 1fr 1fr;
+        }
+        header{
+            grid-area:header;
+        }
+        aside{
+            grid-area:aside;
+        }
+        main{
+            grid-area:main;
+        }
+        footer{
+            grid-area:footer;
+        }
+        header,footer,main,aside{
+            border:5px solid black;
+           padding:50px;
+           text-shadow: 12px 12px 12px purple;
+           box-shadow:12px 12px 12px green;
+           background:conic-gradient(green,pink,blue,red);  
+        }
+        .right{
+        grid-area:hi;
+        }
+    </style>
+</head>
+<body>
+    <div class="my-class">
+        <header> MY header</header>
+        <aside> MY SIDE </aside>
+        <main> MY MAIN </main>
+        <aside class="right">my right side</aside>
+        <footer> MY-footer</footer>
+    </div>
+</body>
+</html>
